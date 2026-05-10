@@ -1,0 +1,234 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "fonte": "Prefeitura de São José dos Campos — https://www.sjc.sp.gov.br/servicos/manutencao-da-cidade/pevs-na-cidade/",
+    "atualizado": "2026-04",
+    "nota": "Coordenadas geocodificadas via Nominatim/OpenStreetMap. Quando o número exato não foi encontrado, usou-se o logradouro completo ou o centroide do bairro (marcado em 'coord_aprox': true)."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.9315964, -23.1883028]},
+      "properties": {
+        "nome": "PEV Urbanova",
+        "regiao": "Oeste",
+        "bairro": "Residencial Montserrat",
+        "endereco": "Avenida Dr. Dilson Lara, 80",
+        "horario_padrao": true,
+        "horario_detalhe": "Seg a sáb: 8h–17h · Dom e feriados: 8h–12h",
+        "tipos": ["reciclaveis", "eletroeletronicos", "entulho", "volumosos", "podas", "oleo", "pneus"],
+        "coord_aprox": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.8298268, -23.2361761]},
+      "properties": {
+        "nome": "PEV Santa Luzia / Putim",
+        "regiao": "Sudeste",
+        "bairro": "Putim",
+        "endereco": "Avenida Vicente Brandão Ferreira, 293",
+        "horario_padrao": true,
+        "horario_detalhe": "Seg a sáb: 8h–17h · Dom e feriados: 8h–12h",
+        "tipos": ["reciclaveis", "eletroeletronicos", "entulho", "volumosos", "podas", "oleo", "pneus"],
+        "coord_aprox": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.8946860, -23.2681191]},
+      "properties": {
+        "nome": "PEV Campo dos Alemães",
+        "regiao": "Sul",
+        "bairro": "Campo dos Alemães",
+        "endereco": "Avenida dos Evangélicos, 601",
+        "horario_padrao": false,
+        "horario_detalhe": "Seg a sáb: 8h–22h · Dom e feriados: 8h–12h (horário estendido)",
+        "tipos": ["reciclaveis", "eletroeletronicos", "entulho", "volumosos", "podas", "oleo", "pneus"],
+        "coord_aprox": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.8867853, -23.2756352]},
+      "properties": {
+        "nome": "PEV Dom Pedro II",
+        "regiao": "Sul",
+        "bairro": "Dom Pedro II",
+        "endereco": "Rua Antônio Eduardo Alvarenga, 130",
+        "horario_padrao": true,
+        "horario_detalhe": "Seg a sáb: 8h–17h · Dom e feriados: 8h–12h",
+        "tipos": ["reciclaveis", "eletroeletronicos", "entulho", "volumosos", "podas", "oleo", "pneus"],
+        "coord_aprox": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.9135083, -23.2469010]},
+      "properties": {
+        "nome": "PEV 31 de Março",
+        "regiao": "Sul",
+        "bairro": "Jardim 31 de Março",
+        "endereco": "Rua Guidoval, 100",
+        "horario_padrao": true,
+        "horario_detalhe": "Seg a sáb: 8h–17h · Dom e feriados: 8h–12h",
+        "tipos": ["reciclaveis", "eletroeletronicos", "entulho", "volumosos", "podas", "oleo", "pneus"],
+        "coord_aprox": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.8928724, -23.2359205]},
+      "properties": {
+        "nome": "PEV Jardim Satélite",
+        "regiao": "Sul",
+        "bairro": "Jardim Satélite",
+        "endereco": "Rua Estrela Dalva, 135",
+        "horario_padrao": true,
+        "horario_detalhe": "Seg a sáb: 8h–17h · Dom e feriados: 8h–12h",
+        "tipos": ["reciclaveis", "eletroeletronicos", "entulho", "volumosos", "podas", "oleo", "pneus"],
+        "coord_aprox": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.8645080, -23.2723993]},
+      "properties": {
+        "nome": "PEV Interlagos",
+        "regiao": "Sul",
+        "bairro": "Jardim Interlagos",
+        "endereco": "Rua Ubirajara Raimundo de Souza, 21",
+        "horario_padrao": true,
+        "horario_detalhe": "Seg a sáb: 8h–17h · Dom e feriados: 8h–12h",
+        "tipos": ["reciclaveis", "eletroeletronicos", "entulho", "volumosos", "podas", "oleo", "pneus"],
+        "coord_aprox": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.7748263, -23.1420738]},
+      "properties": {
+        "nome": "PEV Galo Branco",
+        "regiao": "Leste",
+        "bairro": "Galo Branco",
+        "endereco": "Avenida Benedito Luiz de Medeiros, 811",
+        "horario_padrao": true,
+        "horario_detalhe": "Seg a sáb: 8h–17h · Dom e feriados: 8h–12h",
+        "tipos": ["reciclaveis", "eletroeletronicos", "entulho", "volumosos", "podas", "oleo", "pneus"],
+        "coord_aprox": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.8077685, -23.1837125]},
+      "properties": {
+        "nome": "PEV Novo Horizonte",
+        "regiao": "Leste",
+        "bairro": "Novo Horizonte",
+        "endereco": "Avenida Tancredo Neves, 5630 (esquina com Rua dos Topógrafos)",
+        "horario_padrao": true,
+        "horario_detalhe": "Seg a sáb: 8h–17h · Dom e feriados: 8h–12h",
+        "tipos": ["reciclaveis", "eletroeletronicos", "entulho", "volumosos", "podas", "oleo", "pneus"],
+        "coord_aprox": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.8463860, -23.1737056]},
+      "properties": {
+        "nome": "PEV Jardim Copacabana",
+        "regiao": "Leste",
+        "bairro": "Jardim Copacabana",
+        "endereco": "Rua Charles Diamond, 80 (em frente à Praça Joaquim Figueira de Andrade)",
+        "horario_padrao": true,
+        "horario_detalhe": "Seg a sáb: 8h–17h · Dom e feriados: 8h–12h",
+        "tipos": ["reciclaveis", "eletroeletronicos", "entulho", "volumosos", "podas", "oleo", "pneus"],
+        "coord_aprox": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.808105, -23.1684294]},
+      "properties": {
+        "nome": "PEV Pararangaba",
+        "regiao": "Leste",
+        "bairro": "Jardim Califórnia",
+        "endereco": "Avenida Sansão Peres de Andrade, 55",
+        "horario_padrao": true,
+        "horario_detalhe": "Seg a sáb: 8h–17h · Dom e feriados: 8h–12h",
+        "tipos": ["reciclaveis", "eletroeletronicos", "entulho", "volumosos", "podas", "oleo", "pneus"],
+        "coord_aprox": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.9120498, -23.1686280]},
+      "properties": {
+        "nome": "PEV Altos de Santana",
+        "regiao": "Norte",
+        "bairro": "Santana",
+        "endereco": "Avenida Alto do Rio Doce, 1075 (ao lado da Escola Municipal Vera Babo)",
+        "horario_padrao": true,
+        "horario_detalhe": "Seg a sáb: 8h–17h · Dom e feriados: 8h–12h",
+        "tipos": ["reciclaveis", "eletroeletronicos", "entulho", "volumosos", "podas", "oleo", "pneus"],
+        "coord_aprox": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.8897157, -23.1610655]},
+      "properties": {
+        "nome": "PEV Vila Jaci",
+        "regiao": "Norte",
+        "bairro": "Vila Jaci",
+        "endereco": "Rua Xavantes, 367",
+        "horario_padrao": true,
+        "horario_detalhe": "Seg a sáb: 8h–17h · Dom e feriados: 8h–12h",
+        "tipos": ["reciclaveis", "eletroeletronicos", "entulho", "volumosos", "podas", "oleo", "pneus"],
+        "coord_aprox": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.8693616, -23.1872695]},
+      "properties": {
+        "nome": "PEV Jardim Jussara",
+        "regiao": "Centro",
+        "bairro": "Jardim Jussara",
+        "endereco": "Rua Ana Gonçalves da Cunha, 370 (ao lado do Estádio Martins Pereira)",
+        "horario_padrao": true,
+        "horario_detalhe": "Seg a sáb: 8h–17h · Dom e feriados: 8h–12h",
+        "tipos": ["reciclaveis", "eletroeletronicos", "entulho", "volumosos", "podas", "oleo", "pneus"],
+        "coord_aprox": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.9496979, -22.9109819]},
+      "properties": {
+        "nome": "PEV São Francisco Xavier",
+        "regiao": "Distrito",
+        "bairro": "São Francisco Xavier",
+        "endereco": "Rua Joaquim Cláudio da Silva (localização aproximada)",
+        "horario_padrao": true,
+        "horario_detalhe": "Seg a sáb: 8h–17h · Dom e feriados: 8h–12h",
+        "tipos": ["reciclaveis", "eletroeletronicos", "entulho", "volumosos", "podas", "oleo", "pneus"],
+        "coord_aprox": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-45.9069104, -23.2692086]},
+      "properties": {
+        "nome": "Coopertech",
+        "regiao": "Sul",
+        "bairro": "Residencial União",
+        "endereco": "Residencial União · CEP 12239-050",
+        "horario_padrao": true,
+        "horario_detalhe": "Ponto de coleta específico de eletroeletrônicos. Também faz coleta gratuita em até 48h — tel. (12) 3308-3041",
+        "tipos": ["eletroeletronicos"],
+        "coord_aprox": false
+      }
+    }
+  ]
+}
